@@ -7639,14 +7639,9 @@ async function loadHomepageJobs() {
 
         if (jobsError) throw jobsError;
 
-        const today = getMalaysiaDate();
-
-        const activeJobs = (jobs || []).filter(job => {
-          return (
-            !job.application_deadline ||
-            job.application_deadline >= today
-          );
-        });
+       // KEEP ALL PUBLISHED JOBS
+      // Expired jobs remain visible on homepage.
+        const activeJobs = jobs || [];
 
         // 2. GET COMPANY IDS
         const companyIds = [
@@ -7691,14 +7686,8 @@ async function loadHomepageJobs() {
     const jobs = homepageData.jobs || [];
     const companies = homepageData.companies || [];
 
-    const today = getMalaysiaDate();
-
-    const activeJobs = jobs.filter(job => {
-      return (
-        !job.application_deadline ||
-        job.application_deadline >= today
-      );
-    });
+   // DISPLAY ALL PUBLISHED JOBS
+     const activeJobs = jobs;
 
     // UPDATE PUBLISHED JOB COUNT
     updateHomepagePublishedJobCount(jobs.length);

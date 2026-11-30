@@ -7388,6 +7388,33 @@ function renderHomepageJobs(jobs) {
     );
 
     header.append(logo, companyName);
+     // CHECK EXPIRED JOB
+const today = getMalaysiaDate();
+
+const isExpired =
+  job.application_deadline &&
+  job.application_deadline < today;
+
+if (isExpired) {
+  const expiredBadge = createTextElement(
+    "span",
+    "job-card-expired",
+    "EXPIRED"
+  );
+
+  expiredBadge.style.cssText = `
+    display: inline-block;
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 8px;
+  `;
+
+  header.appendChild(expiredBadge);
+}
 
       const title = createTextElement(
       "h3",

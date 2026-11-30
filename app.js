@@ -7388,6 +7388,7 @@ function renderHomepageJobs(jobs) {
     );
 
     header.append(logo, companyName);
+     
      // CHECK EXPIRED JOB
 const today = getMalaysiaDate();
 

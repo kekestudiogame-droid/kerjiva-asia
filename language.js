@@ -933,7 +933,8 @@ kcp_footer: "© Kerjiva - Platform Kerjaya Malaysia",
      
      
 // ================= INFORMATION CENTER - ARTICLE 8 =================
-
+     
+ev_back: "← Kembali ke Kerjiva",
 ev_category: "PANDUAN AKAUN",
 ev_title: "Kepentingan Pengesahan E-mel untuk Akaun Kerjiva Anda",
 ev_subtitle: "Ketahui mengapa pengesahan e-mel penting untuk melindungi akaun anda dan mendapatkan pengalaman yang lebih baik semasa menggunakan perkhidmatan Kerjiva.",

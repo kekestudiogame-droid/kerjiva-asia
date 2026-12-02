@@ -930,7 +930,61 @@ kcp_visit_text: "Lawati",
 kcp_visit_end: "untuk mengetahui lebih lanjut tentang Kerjiva dan meneroka ciri-ciri yang tersedia.",
 kcp_closing: "Kerjiva — Platform Kerjaya Malaysia.",
 kcp_footer: "© Kerjiva - Platform Kerjaya Malaysia",
+     
+     
+// ================= INFORMATION CENTER - ARTICLE 8 =================
 
+ev_category: "PANDUAN AKAUN",
+ev_title: "Kepentingan Pengesahan E-mel untuk Akaun Kerjiva Anda",
+ev_subtitle: "Ketahui mengapa pengesahan e-mel penting untuk melindungi akaun anda dan mendapatkan pengalaman yang lebih baik semasa menggunakan perkhidmatan Kerjiva.",
+
+ev_intro_1: "Pengesahan e-mel merupakan salah satu langkah penting semasa mendaftar dan menggunakan akaun Kerjiva. Setiap pengguna, termasuk pencari kerja dan syarikat, perlu mengesahkan alamat e-mel yang didaftarkan.",
+ev_intro_2: "Proses ini membantu mengesahkan bahawa alamat e-mel yang digunakan semasa pendaftaran boleh diakses oleh pemilik akaun. Pengesahan ini juga merupakan langkah penting untuk membantu pengguna menjaga keselamatan akaun serta menerima maklumat penting berkaitan akaun Kerjiva mereka.",
+
+ev_why_heading: "Mengapa Pengesahan E-mel Penting?",
+ev_why_intro: "Pengesahan alamat e-mel memberikan beberapa manfaat semasa menggunakan Kerjiva. Proses ini membantu memastikan bahawa alamat e-mel yang didaftarkan adalah milik anda dan boleh diakses apabila diperlukan.",
+
+ev_benefit_1_title: "Keselamatan akaun:",
+ev_benefit_1_text: "Pengesahan e-mel membantu mengesahkan bahawa anda mempunyai akses kepada alamat e-mel yang didaftarkan dengan akaun Kerjiva anda.",
+ev_benefit_2_title: "Pemberitahuan penting:",
+ev_benefit_2_text: "Alamat e-mel yang sah membantu anda menerima maklumat penting berkaitan akaun dan perkhidmatan Kerjiva.",
+ev_benefit_3_title: "Akses akaun:",
+ev_benefit_3_text: "Pengesahan merupakan sebahagian daripada proses pendaftaran akaun dan perlu diselesaikan sebelum anda boleh menggunakan perkhidmatan akaun tersebut.",
+ev_benefit_4_title: "Kebolehpercayaan akaun:",
+ev_benefit_4_text: "Pengesahan membantu memastikan alamat e-mel yang dikaitkan dengan akaun anda boleh diakses oleh anda.",
+
+ev_steps_heading: "Bagaimanakah Cara Mengesahkan E-mel?",
+ev_steps_intro: "Selepas mendaftar akaun Kerjiva, ikuti langkah-langkah berikut untuk melengkapkan pengesahan e-mel:",
+
+ev_step_1_heading: "1. Daftar atau Log Masuk ke Kerjiva",
+ev_step_1_text: "Daftar akaun Kerjiva menggunakan alamat e-mel yang aktif. Pastikan alamat e-mel yang dimasukkan adalah betul dan anda boleh mengakses peti masuk e-mel tersebut.",
+
+ev_step_2_heading: "2. Semak Peti Masuk E-mel Anda",
+ev_step_2_text: "Selepas pendaftaran, semak peti masuk alamat e-mel yang anda gunakan untuk membuat akaun Kerjiva. Cari mesej pengesahan e-mel yang dihantar kepada anda.",
+
+ev_step_3_heading: "3. Buka E-mel Pengesahan",
+ev_step_3_text: "Buka e-mel pengesahan tersebut dan baca arahan yang diberikan. Pastikan mesej berkenaan berkaitan dengan akaun Kerjiva anda.",
+
+ev_step_4_heading: "4. Klik Pautan Pengesahan",
+ev_step_4_text: "Klik pautan pengesahan dalam e-mel untuk mengesahkan alamat e-mel anda. Setelah proses pengesahan berjaya, alamat e-mel anda akan disahkan.",
+
+ev_troubleshoot_heading: "Bagaimana Jika Anda Tidak Menerima E-mel Pengesahan?",
+ev_troubleshoot_intro: "Jika e-mel pengesahan tidak muncul dalam peti masuk anda, jangan risau. Anda boleh mencuba langkah-langkah berikut:",
+
+ev_troubleshoot_1_title: "Semak folder Spam atau Junk:",
+ev_troubleshoot_1_text: "E-mel pengesahan kadangkala ditapis dan dimasukkan ke dalam folder ini.",
+ev_troubleshoot_2_title: "Pastikan alamat e-mel yang didaftarkan adalah betul:",
+ev_troubleshoot_2_text: "Semak semula alamat e-mel yang anda masukkan semasa membuat akaun Kerjiva.",
+ev_troubleshoot_3_title: "Semak semula peti masuk e-mel:",
+ev_troubleshoot_3_text: "Muat semula peti masuk e-mel anda dan berikan sedikit masa untuk mesej pengesahan diterima.",
+ev_troubleshoot_4_title: "Gunakan pilihan hantar semula e-mel pengesahan:",
+ev_troubleshoot_4_text: "Jika pilihan ini tersedia, minta e-mel pengesahan dihantar semula dan semak peti masuk anda sekali lagi.",
+
+ev_security_heading: "Utamakan Keselamatan Akaun Anda",
+ev_security_text_1: "Pengesahan e-mel merupakan langkah yang mudah tetapi penting untuk membantu melindungi akaun Kerjiva anda. Dengan mengesahkan alamat e-mel, anda membantu memastikan maklumat hubungan yang didaftarkan dengan akaun anda boleh diakses oleh anda.",
+ev_security_text_2: "Sama ada anda seorang pencari kerja yang sedang meneroka peluang kerjaya atau syarikat yang menguruskan aktiviti pengambilan pekerja, melengkapkan pengesahan e-mel membantu anda memulakan penggunaan akaun Kerjiva.",
+
+ev_closing: "Sahkan alamat e-mel anda selepas pendaftaran dan utamakan keselamatan akaun semasa menggunakan Kerjiva.",
 
 
 

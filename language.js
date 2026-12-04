@@ -988,7 +988,52 @@ ev_security_text_2: "Sama ada anda seorang pencari kerja yang sedang meneroka pe
 
 ev_closing: "Sahkan alamat e-mel anda selepas pendaftaran dan utamakan keselamatan akaun semasa menggunakan Kerjiva.",
 
+     
+// ================= INFORMATION CENTER - ARTICLE 9 =================
 
+kj_menu_title: "Perjalanan Kerjiva: Menghubungkan Kerjaya Merentasi Sempadan",
+kj_back: "← Kembali ke Kerjiva",
+kj_category: "TENTANG KERJIVA",
+kj_title: "Perjalanan Kerjiva: Menghubungkan Kerjaya Merentasi Sempadan",
+kj_subtitle: "Dari Indonesia ke Malaysia, membina lebih banyak peluang dan menghubungkan orang ramai dengan peluang kerjaya.",
+
+kj_intro_1: "Setiap perjalanan yang bermakna bermula dengan sebuah idea. Kerjiva diwujudkan dengan misi yang mudah: membantu pencari kerja menemui peluang kerjaya dan membantu syarikat berhubung dengan bakat berpotensi melalui platform digital yang mudah diakses.",
+kj_intro_2: "Apa yang bermula di Indonesia kini berkembang menjadi perjalanan yang lebih luas. Kerjiva telah mengembangkan kehadirannya ke Malaysia sebagai satu lagi langkah untuk menghubungkan kerjaya dan peluang merentasi sempadan negara.",
+
+kj_indonesia_heading: "Memulakan Perjalanan di Indonesia",
+kj_indonesia_1: "Kerjiva bermula di Indonesia dengan matlamat menjadikan proses pencarian kerja dan pengambilan pekerja lebih mudah diakses. Platform ini dibangunkan untuk menyediakan ruang kepada pencari kerja meneroka kekosongan jawatan dan membina profil profesional, di samping membantu syarikat berkongsi peluang pekerjaan serta berhubung dengan pemohon.",
+kj_indonesia_2: "Seiring dengan perkembangan platform, semakin ramai syarikat dan pencari kerja menyertai komuniti Kerjiva. Penyertaan mereka menjadi bahagian penting dalam pertumbuhan platform dan mendorong kami untuk terus menambah baik pengalaman pengguna.",
+
+kj_malaysia_heading: "Mengembangkan Operasi ke Malaysia",
+kj_malaysia_1: "Bab seterusnya dalam perjalanan Kerjiva ialah pengembangannya ke Malaysia. Perkembangan ini membawa platform lebih dekat kepada komuniti syarikat dan pencari kerja yang lebih luas, di samping membina asas untuk peluang merentasi lebih daripada satu negara.",
+kj_malaysia_2: "Kerjiva Malaysia dibangunkan dengan tujuan yang sama: memudahkan syarikat menerbitkan kekosongan jawatan dan membantu pencari kerja menemui peluang yang sesuai dengan minat serta kelayakan mereka.",
+
+kj_growth_heading: "Komuniti yang Semakin Berkembang",
+kj_growth_intro: "Setiap pendaftaran mewakili seseorang yang sedang mengambil langkah ke arah peluang baharu atau syarikat yang ingin mencari bakat. Komuniti Kerjiva terus berkembang melalui kedua-dua platform.",
+
+kj_stat_1: "Kira-kira 50 syarikat berdaftar di Kerjiva Indonesia.",
+kj_stat_2: "9 syarikat berdaftar di Kerjiva Malaysia.",
+kj_stat_3: "Hampir 60 pencari kerja berdaftar di kedua-dua platform.",
+
+kj_growth_note: "Angka ini menunjukkan jumlah pendaftaran dan perkembangan komuniti. Ia bukan dakwaan mengenai penempatan pekerjaan yang telah selesai atau kejayaan pengambilan pekerja.",
+
+kj_platform_heading: "Membangunkan Platform Kerjaya yang Lebih Baik",
+kj_platform_intro: "Kerjiva terus menambah baik platformnya untuk menyokong pencari kerja dan syarikat. Pembangunan kami memberi tumpuan kepada ciri-ciri praktikal yang memudahkan perjalanan proses pengambilan pekerja.",
+
+kj_feature_1: "Senarai pekerjaan yang membantu pencari kerja meneroka peluang yang tersedia.",
+kj_feature_2: "Profil profesional yang membolehkan pencari kerja memaparkan kelayakan dan pengalaman mereka.",
+kj_feature_3: "Ciri-ciri syarikat yang menyokong penerbitan kekosongan jawatan dan pengurusan pemohon.",
+kj_feature_4: "Kemudahan permohonan yang membantu menghubungkan pencari kerja dengan syarikat yang sedang mengambil pekerja.",
+kj_feature_5: "Ciri keselamatan akaun yang direka untuk menyokong pengalaman pengguna yang lebih dipercayai.",
+
+kj_trust_heading: "Berkembang dengan Kepercayaan dan Penambahbaikan Berterusan",
+kj_trust_1: "Kami percaya bahawa platform kerjaya haruslah berguna, mudah diakses dan sentiasa ditambah baik. Setiap ciri dan keputusan pembangunan merupakan sebahagian daripada usaha kami untuk menyediakan pengalaman yang lebih baik kepada individu dan syarikat yang menggunakan Kerjiva.",
+kj_trust_2: "Perjalanan ini masih diteruskan. Kami terus mempelajari keperluan pengguna dan berusaha menjadikan Kerjiva lebih bermanfaat seiring dengan perkembangan komuniti.",
+
+kj_future_heading: "Melangkah ke Hadapan",
+kj_future_text: "Pengembangan dari Indonesia ke Malaysia merupakan satu pencapaian penting, tetapi ia hanyalah sebahagian daripada perjalanan Kerjiva yang lebih besar. Visi kami adalah untuk terus membina hubungan antara individu, syarikat dan peluang kerjaya merentasi sempadan negara.",
+
+kj_closing: "Kerjiva — Your Career, Your Future.",
 
 
     /* ================= JOBSEEKER DASHBOARD ================= */

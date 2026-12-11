@@ -1,1 +1,498 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Latest Jobs in Malaysia | Kerjiva Malaysia</title>
+
+  <meta
+    name="description"
+    content="Explore published job opportunities across Malaysia on Kerjiva Malaysia. Discover career opportunities from companies in Kuala Lumpur, Selangor, Johor and more."
+  >
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://my.kerjiva.com/jobs.html">
+  <link rel="icon" type="image/png" href="./kerjiva-favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Latest Jobs in Malaysia | Kerjiva Malaysia">
+  <meta
+    property="og:description"
+    content="Explore published job opportunities across Malaysia with Kerjiva Malaysia."
+  >
+  <meta property="og:url" content="https://my.kerjiva.com/jobs.html">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .public-jobs-section {
+      padding: 55px 0;
+      min-height: 65vh;
+    }
+
+    .public-jobs-intro {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .public-jobs-intro h1 {
+      color: #123b6d;
+      margin-bottom: 12px;
+    }
+
+    .public-jobs-intro p {
+      max-width: 720px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .public-jobs-count {
+      margin-bottom: 22px;
+      font-weight: 600;
+      color: #123b6d;
+    }
+
+    .public-job-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .public-job-card h2 {
+      color: #123b6d;
+      font-size: 21px;
+      margin: 0 0 10px;
+    }
+
+    .public-job-company {
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .public-job-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin: 12px 0;
+      color: #4b5563;
+      font-size: 14px;
+    }
+
+    .public-job-description {
+      line-height: 1.7;
+      margin-top: 12px;
+      white-space: pre-line;
+    }
+
+    .public-job-status {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 20px;
+      background: #e8f1fb;
+      color: #123b6d;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .public-job-status.expired {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .public-jobs-message {
+      text-align: center;
+      padding: 35px 15px;
+      line-height: 1.7;
+    }
+
+    .public-jobs-cta {
+      text-align: center;
+      margin-top: 35px;
+    }
+
+    .public-jobs-cta a {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #123b6d;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .public-jobs-cta a:hover {
+      background: #0d2d52;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="container header-content">
+    <a href="https://my.kerjiva.com/" class="logo">
+      <img src="kerjiva.jpg.png" alt="Kerjiva Logo">
+      <small>Malaysia</small>
+    </a>
+
+    <div class="header-actions">
+      <a href="https://my.kerjiva.com/" class="login-btn">
+        Visit Kerjiva Malaysia
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="public-jobs-section">
+    <div class="container">
+
+      <div class="public-jobs-intro">
+        <span class="section-label">CAREER OPPORTUNITIES</span>
+
+        <h1>Latest Job Opportunities in Malaysia</h1>
+
+        <p>
+          Explore published job opportunities from companies
+          across Malaysia. Discover career opportunities in
+          different industries, locations and employment types.
+        </p>
+      </div>
+
+      <p
+        id="publicJobsCount"
+        class="public-jobs-count"
+        aria-live="polite"
+      >
+        Loading published jobs...
+      </p>
+
+      <div id="publicJobsGrid" class="jobs-grid">
+        <div class="public-jobs-message">
+          Loading job opportunities...
+        </div>
+      </div>
+
+      <div class="public-jobs-cta">
+        <p>
+          Interested in exploring more opportunities?
+          Visit the official Kerjiva Malaysia website.
+        </p>
+
+        <a href="https://my.kerjiva.com/">
+          Visit Kerjiva Malaysia
+        </a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <p>
+        © 2026 Kerjiva Malaysia. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- Existing Supabase and Central Data Synchronizer -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+
+<script>
+/* =====================================================
+   KERJIVA MALAYSIA
+   PUBLIC JOB INDEX
+===================================================== */
+
+document.addEventListener("DOMContentLoaded", async function () {
+
+  const jobsGrid = document.getElementById("publicJobsGrid");
+  const jobsCount = document.getElementById("publicJobsCount");
+
+  if (!jobsGrid || !jobsCount) return;
+
+  function showMessage(message) {
+    jobsGrid.replaceChildren();
+
+    const paragraph = document.createElement("p");
+    paragraph.className = "public-jobs-message";
+    paragraph.textContent = message;
+
+    jobsGrid.appendChild(paragraph);
+  }
+
+  function addText(parent, tag, className, value) {
+    const element = document.createElement(tag);
+
+    if (className) {
+      element.className = className;
+    }
+
+    element.textContent = value || "";
+
+    parent.appendChild(element);
+
+    return element;
+  }
+
+  function isExpired(deadline) {
+    if (!deadline) return false;
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    const deadlineDate = new Date(deadline + "T00:00:00");
+
+    if (Number.isNaN(deadlineDate.getTime())) {
+      return false;
+    }
+
+    return deadlineDate < today;
+  }
+
+  function formatDate(dateValue) {
+    if (!dateValue) return "";
+
+    const date = new Date(dateValue);
+
+    if (Number.isNaN(date.getTime())) return "";
+
+    return date.toLocaleDateString("en-MY", {
+      day: "numeric",
+      month: "short",
+      year: "numeric"
+    });
+  }
+
+  function formatSalary(job) {
+    if (
+      job.salary_min == null &&
+      job.salary_max == null
+    ) {
+      return "";
+    }
+
+    const currency = job.salary_currency || "MYR";
+
+    const minimum = job.salary_min != null
+      ? Number(job.salary_min).toLocaleString("en-MY")
+      : "";
+
+    const maximum = job.salary_max != null
+      ? Number(job.salary_max).toLocaleString("en-MY")
+      : "";
+
+    if (minimum && maximum) {
+      return currency + " " + minimum + " - " + maximum;
+    }
+
+    if (minimum) {
+      return "From " + currency + " " + minimum;
+    }
+
+    return "Up to " + currency + " " + maximum;
+  }
+
+  function renderJobs(jobs) {
+    jobsGrid.replaceChildren();
+
+    if (!jobs || jobs.length === 0) {
+      jobsCount.textContent = "0 Published Jobs";
+
+      showMessage(
+        "There are currently no published job opportunities. Please visit Kerjiva Malaysia for updates."
+      );
+
+      return;
+    }
+
+    jobsCount.textContent =
+      jobs.length + " Published Job Opportunities";
+
+    jobs.forEach(function (job) {
+
+      const card = document.createElement("article");
+      card.className = "public-job-card";
+
+      const expired = isExpired(job.application_deadline);
+
+      const status = document.createElement("span");
+      status.className = expired
+        ? "public-job-status expired"
+        : "public-job-status";
+
+      status.textContent = expired ? "Expired" : "Published";
+      card.appendChild(status);
+
+      addText(
+        card,
+        "h2",
+        "",
+        job.title || "Job Opportunity"
+      );
+
+      if (job.company_name) {
+        addText(
+          card,
+          "p",
+          "public-job-company",
+          job.company_name
+        );
+      }
+
+      const meta = document.createElement("div");
+      meta.className = "public-job-meta";
+
+      const location = [job.city, job.state]
+        .filter(Boolean)
+        .join(", ");
+
+      if (location) {
+        addText(meta, "span", "", "Location: " + location);
+      }
+
+      if (job.job_type) {
+        addText(meta, "span", "", "Type: " + job.job_type);
+      }
+
+      if (job.category) {
+        addText(meta, "span", "", "Category: " + job.category);
+      }
+
+      const salary = formatSalary(job);
+
+      if (salary) {
+        addText(meta, "span", "", "Salary: " + salary);
+      }
+
+      card.appendChild(meta);
+
+      if (job.description) {
+        addText(
+          card,
+          "p",
+          "public-job-description",
+          job.description
+        );
+      }
+
+      if (job.application_deadline) {
+        addText(
+          card,
+          "p",
+          "",
+          "Application Deadline: " +
+          formatDate(job.application_deadline)
+        );
+      }
+
+      if (job.published_at || job.created_at) {
+        addText(
+          card,
+          "p",
+          "",
+          "Published: " +
+          formatDate(job.published_at || job.created_at)
+        );
+      }
+
+      jobsGrid.appendChild(card);
+    });
+  }
+
+  try {
+
+    const sync = window.kerjivaMalaysiaSync;
+
+    if (!sync) {
+      throw new Error(
+        "Kerjiva Malaysia Data Synchronizer is unavailable."
+      );
+    }
+
+    const jobs = await sync.get(
+      "homepage-published-jobs-with-companies",
+
+      async function ({ supabase }) {
+
+        const { data: jobData, error: jobError } =
+          await supabase
+            .from("jobs")
+            .select(
+              "id,title,description,job_type,category,city,state,salary_min,salary_max,salary_currency,application_deadline,created_at,published_at,company_id"
+            )
+            .eq("status", "published")
+            .order("created_at", { ascending: false });
+
+        if (jobError) throw jobError;
+
+        const publishedJobs = jobData || [];
+
+        const companyIds = [
+          ...new Set(
+            publishedJobs
+              .map(job => job.company_id)
+              .filter(Boolean)
+          )
+        ];
+
+        let companies = [];
+
+        if (companyIds.length > 0) {
+
+          const { data: companyData, error: companyError } =
+            await supabase
+              .from("public_job_companies")
+              .select("id,company_name")
+              .in("id", companyIds);
+
+          if (companyError) throw companyError;
+
+          companies = companyData || [];
+        }
+
+        const companyMap = new Map(
+          companies.map(company => [
+            company.id,
+            company.company_name
+          ])
+        );
+
+        return publishedJobs.map(job => ({
+          ...job,
+          company_name: companyMap.get(job.company_id) || ""
+        }));
+      },
+
+      { scope: "public" }
+    );
+
+    renderJobs(jobs);
+
+  } catch (error) {
+
+    console.error("Kerjiva Public Jobs Error:", error);
+
+    jobsCount.textContent = "Unable to load published jobs.";
+
+    showMessage(
+      "Job opportunities could not be loaded at this time. Please visit Kerjiva Malaysia."
+    );
+  }
+
+});
+</script>
+
+</body>
+</html>
